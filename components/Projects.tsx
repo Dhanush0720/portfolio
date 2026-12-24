@@ -2,26 +2,26 @@
 
 const projects = [
   {
-    cat: "Web Application",
+    cat: "E-commerce • Retail",
     title: "Devi Hardware and Plywoods",
-    desc: "A full-stack personal finance application that leverages machine learning to automatically categorize expenses and provide predictive budgeting insights.",
-    tech: ["React", "Node.js", "Python", "MongoDB"],
+    desc: "An online store for polywood furniture, doors and boards. Customers search by category, add to cart and check out, while an admin area manages products, stock levels and orders.",
+    tech: ["React", "Next.js", "MongoDB"],
     link: "https://devi-hardware-and-plywoods.vercel.app",
     featured: false,
   },
   {
-    cat: "Performance • Finance",
+    cat: "Inventory • Education",
     title: "College Inventory System",
-    desc: "High-performance inventory management platform with real-time stock tracking, mess menu management, and role-based access control for institutions.",
+    desc: "A management system that keeps a college's stock, mess and staff in one place, with role-based access, an English and Telugu interface, and password reset over WhatsApp.",
     tech: ["React", "Node.js", "MongoDB", "JWT"],
     link: "https://invertory-system-zeta.vercel.app",
     featured: true,
   },
   {
-    cat: "new • beginning • html • css",
-    title: "Codenow assignment",
-    desc: "First practical assignment by codenow.",
-    tech: ["html", "css", "js"],
+    cat: "Landing Page",
+    title: "CodeNow Assignment",
+    desc: "A landing page for a coding-practice platform, built as my first practical assignment for CodeNow.",
+    tech: ["HTML", "CSS", "JavaScript"],
     link: "https://codenow-assignment-ashen.vercel.app",
     featured: false,
   },
@@ -56,8 +56,8 @@ export default function Projects() {
             <span className="absolute -bottom-3 left-0 w-64 h-1 bg-[#ff2a2a] rounded-full block" />
           </h2>
           <p className="text-gray-500 text-base font-medium max-w-lg mt-6" style={{ fontFamily: "Inter, sans-serif" }}>
-            A curated portfolio of production-grade platforms, full-stack
-            microservices, and AI models built for scale and speed.
+            Full-stack web applications and front-end work, all live and ready
+            to try.
           </p>
         </div>
 

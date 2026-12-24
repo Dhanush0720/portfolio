@@ -12,9 +12,23 @@ interface Certification {
 
 const certificationsList: Certification[] = [
   {
+    name: "ServiceNow CIS – Data Foundations (CIS-DF)",
+    org: "ServiceNow",
+    year: "Jul 2026",
+    cat: "CMDB • CSDM",
+    pdfPath: "/certificates/ServiceNow CIS - Data Foundations (CIS-DF).pdf",
+  },
+  {
+    name: "ServiceNow Certified Application Developer (CAD)",
+    org: "ServiceNow",
+    year: "Jul 2026",
+    cat: "Cloud • App Dev",
+    pdfPath: "/certificates/ServiceNow Certified Application Developer (CAD).pdf",
+  },
+  {
     name: "ServiceNow Certified System Administrator (CSA)",
     org: "ServiceNow",
-    year: "2025",
+    year: "Jun 2026",
     cat: "Cloud • ITSM",
     pdfPath: "/certificates/ServiceNow Certified System Administrator (CSA).pdf",
   },
@@ -86,7 +100,7 @@ const certificationsList: Certification[] = [
   {
     name: "C Programming Basics",
     org: "Simplilearn",
-    year: "2025",
+    year: "Oct 2024",
     cat: "Core CS",
     pdfPath: "/certificates/C Programming Basics Kick start your programming career.pdf",
   },

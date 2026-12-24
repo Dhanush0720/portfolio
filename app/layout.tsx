@@ -21,9 +21,12 @@ export default function RootLayout({
           href="https://fonts.gstatic.com"
           crossOrigin="anonymous"
         />
+        {/* precedence lets React hoist this link; without it, the comment Netlify
+            injects into <head> causes a hydration error (#418). */}
         <link
           href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
           rel="stylesheet"
+          precedence="default"
         />
       </head>
       <body className="antialiased">{children}</body>
