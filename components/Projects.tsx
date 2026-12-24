@@ -6,7 +6,6 @@ interface Project {
   desc: string;
   tech: string[];
   link?: string;
-  linkLabel?: string;
   featured: boolean;
 }
 
@@ -23,8 +22,6 @@ const projects: Project[] = [
     title: "Campus Lost and Found with AI Matching",
     desc: "Rule-based match scoring plus an AI Agent that reviews likely lost and found pairs. Includes claim verification, an append-only custody log, and approval-based disposal of unclaimed items.",
     tech: ["ServiceNow", "AI Agent", "TypeScript"],
-    link: "https://github.com/Dhanush0720/Lost_and_found_servicenow",
-    linkLabel: "View Code",
     featured: true,
   },
   {
@@ -132,7 +129,7 @@ export default function Projects() {
                 className="flex items-center gap-1.5 text-sm font-bold text-gray-900 hover:text-[#ff2a2a] transition-colors duration-200 mt-2"
                 style={{ fontFamily: "'Space Grotesk', sans-serif" }}
               >
-                {proj.linkLabel ?? "View Project"}
+                View Project
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                 </svg>
