@@ -61,13 +61,13 @@ export default function Contact() {
           {/* Left Column: Info & Details */}
           <div className="md:col-span-5 flex flex-col items-start text-left">
             <span className="font-mono text-xs text-[var(--color-accent)] font-semibold uppercase tracking-widest block mb-2">
-              06 . Connect
+              07 . Connect
             </span>
             <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight mb-8">
               Let's Build Something
             </h2>
             <p className="font-body text-gray-400 leading-relaxed mb-12 max-w-sm">
-              I am open to software engineering, full-stack, and machine learning internships.
+              I am looking for Software Development Engineer and Full-Stack Developer roles.
               Drop me a line or send a direct email.
             </p>
 
@@ -100,7 +100,7 @@ export default function Contact() {
                   Location
                 </span>
                 <span className="font-display text-lg font-bold text-white">
-                  Andhra Pradesh, India
+                  Vijayawada, Andhra Pradesh
                 </span>
               </div>
             </div>

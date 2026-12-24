@@ -2,6 +2,24 @@
 
 import { useRef, useState } from "react";
 
+const serviceNowCerts = [
+  {
+    short: "CSA",
+    name: "System Administrator",
+    pdf: "/certificates/ServiceNow Certified System Administrator (CSA).pdf",
+  },
+  {
+    short: "CAD",
+    name: "Application Developer",
+    pdf: "/certificates/ServiceNow Certified Application Developer (CAD).pdf",
+  },
+  {
+    short: "CIS-DF",
+    name: "Data Foundations",
+    pdf: "/certificates/ServiceNow CIS - Data Foundations (CIS-DF).pdf",
+  },
+];
+
 export default function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isMuted, setIsMuted] = useState(true);
@@ -39,20 +57,40 @@ export default function Hero() {
         {/* Left: Text Content */}
         <div className="md:col-span-7 flex flex-col items-start text-left animate-fade-in-up">
           <span className="font-mono text-sm text-[var(--color-accent)] font-semibold uppercase tracking-widest mb-4">
-            Available for Internships
+            Open to SDE &amp; Full-Stack Roles
           </span>
           <h1 className="font-display text-5xl md:text-7xl font-bold leading-[1.05] tracking-tight mb-6">
             Hi, I'm <span className="text-[var(--color-accent)]">Dhanush.</span>
             <br />
-            AI/ML &amp; Full-Stack
+            Full-Stack &amp;
             <br />
-            Developer
+            ServiceNow Developer
           </h1>
-          <p className="font-body text-gray-400 text-lg md:text-xl max-w-xl mb-10 leading-relaxed">
-            I'm a B.Tech AI &amp; ML student building high-performance,
-            data-driven digital experiences. Shipped predictive models and modern
-            web apps using Python, ML frameworks, and full-stack technologies.
+          <p className="font-body text-gray-400 text-lg md:text-xl max-w-xl mb-8 leading-relaxed">
+            I'm a B.Tech AI &amp; ML student and a ServiceNow CSA and CAD certified
+            developer. I build full-stack web apps, ServiceNow solutions, and
+            machine learning models with Java, Python, JavaScript, and SQL.
           </p>
+
+          {/* ServiceNow certification badges */}
+          <div className="mb-10">
+            <p className="font-body text-sm text-gray-400 mb-3">ServiceNow certified</p>
+            <ul className="flex flex-wrap gap-3">
+              {serviceNowCerts.map((c) => (
+                <li key={c.short}>
+                  <a
+                    href={c.pdf}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex flex-col rounded-xl border border-gray-700 bg-white/5 px-4 py-2.5 hover:border-[var(--color-accent)] transition-colors duration-300"
+                  >
+                    <span className="font-display text-base font-bold text-white">{c.short}</span>
+                    <span className="font-body text-xs text-gray-400">{c.name}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
 
           <div className="flex flex-wrap gap-4">
             <button
@@ -67,6 +105,14 @@ export default function Hero() {
             >
               Contact Me
             </button>
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-body text-sm font-semibold uppercase tracking-wider border border-gray-700 bg-white/5 backdrop-blur-sm text-white px-8 py-4 rounded-full hover:bg-white hover:text-black hover:border-white transition-all duration-300"
+            >
+              View Resume
+            </a>
           </div>
         </div>
 

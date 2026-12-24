@@ -60,9 +60,9 @@ export default function About() {
             <span className="font-black underline underline-offset-2">
               DHANUSH SUDARSHANAM
             </span>
-            , a passionate AI/ML & full-stack developer based in Andhra Pradesh,
-            dedicated to crafting clean, functional, and highly scalable web
-            applications.
+            , a full-stack and ServiceNow developer based in Vijayawada, Andhra
+            Pradesh. I&apos;m studying B.Tech in AI &amp; ML and made the top 4
+            shortlist at HackNow 2026 by ServiceNow and Accenture.
           </p>
 
           {/* Tech stack logos — using SVG text icons */}

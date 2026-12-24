@@ -197,7 +197,7 @@ export default function Certifications() {
         <div className="mb-14 flex justify-between items-end relative w-full z-20 flex-shrink-0">
           <div className="relative max-w-xl">
             <div className="inline-block border border-gray-300 rounded-full px-4 py-1 text-xs font-bold text-gray-600 mb-4 shadow-sm bg-white">
-              System Badges
+              Certifications
             </div>
             <h2 className="font-display text-3xl md:text-5xl font-black text-gray-900 tracking-tight relative inline-block">
               Professional Credentials
@@ -254,6 +254,7 @@ export default function Certifications() {
         >
           {infiniteList.map((cert, idx) => {
             const displayIndex = (idx % certificationsList.length) + 1;
+            const isCopy = idx >= certificationsList.length;
             const num = displayIndex < 10 ? `0${displayIndex}` : `${displayIndex}`;
 
             return (
@@ -292,13 +293,27 @@ export default function Certifications() {
                           {cert.name}
                         </h3>
                       </div>
-                      <div className="border-t border-gray-200/50 pt-3 mt-3">
-                        <p className="text-gray-400 text-[9px] font-bold tracking-tight uppercase">
-                          Issued System Node
-                        </p>
-                        <p className="text-gray-700 text-xs font-semibold truncate">
-                          {cert.org}
-                        </p>
+                      <div className="border-t border-gray-200/50 pt-3 mt-3 flex items-end justify-between gap-2">
+                        <div className="min-w-0">
+                          <p className="text-gray-500 text-[11px] font-medium">Issued by</p>
+                          <p className="text-gray-700 text-xs font-semibold truncate">
+                            {cert.org}
+                          </p>
+                        </div>
+                        {/* Reachable by tap: cards only flip on devices with hover */}
+                        {cert.pdfPath && (
+                          <a
+                            href={cert.pdfPath}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`View certificate: ${cert.name}`}
+                            aria-hidden={isCopy}
+                            tabIndex={isCopy ? -1 : undefined}
+                            className="flex-shrink-0 -m-2 p-3 text-xs font-bold text-[#d91c1c] underline underline-offset-2"
+                          >
+                            View
+                          </a>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -311,15 +326,10 @@ export default function Certifications() {
                           <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                         </svg>
                       </div>
-                      <span className="text-[10px] tracking-widest font-mono text-gray-500 font-bold uppercase">
-                        Secured Node
-                      </span>
+                      <span className="text-xs text-gray-400 font-medium">{cert.year}</span>
                     </div>
 
                     <div className="my-auto text-center px-2">
-                      <p className="text-[10px] text-gray-400 font-mono mb-1 uppercase tracking-wider">
-                        Verification Object
-                      </p>
                       <h4 className="text-xs text-white font-medium line-clamp-2 mb-4">
                         {cert.name}
                       </h4>
@@ -329,27 +339,24 @@ export default function Certifications() {
                           target="_blank"
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-2 bg-[#ff2a2a] text-white px-4 py-2 rounded-xl text-xs font-bold hover:bg-red-600 transition-colors duration-300 shadow-md shadow-red-900/30 select-none"
+                          aria-hidden
+                          tabIndex={-1}
                           onClick={(e) => e.stopPropagation()}
                         >
-                          <span>View PDF Certificate</span>
+                          <span>View certificate</span>
                           <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                           </svg>
                         </a>
                       ) : (
                         <span className="inline-flex items-center gap-2 bg-white/10 text-gray-300 px-4 py-2 rounded-xl text-xs font-bold border border-white/10 select-none">
-                          Credential Active
+                          Certificate on request
                         </span>
                       )}
                     </div>
 
                     <div className="flex justify-between items-center">
-                      <span className="text-[9px] font-mono text-gray-600 uppercase tracking-wider">
-                        {cert.cat}
-                      </span>
-                      <span className="text-[9px] font-mono text-gray-600 uppercase tracking-wider">
-                        {cert.year}
-                      </span>
+                      <span className="text-xs text-gray-400">{cert.org}</span>
                     </div>
                   </div>
 

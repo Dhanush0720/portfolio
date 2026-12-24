@@ -1,22 +1,18 @@
 "use client";
 
 const skillCategories = [
+  { title: "Languages", skills: ["Java", "Python", "C", "JavaScript", "SQL"] },
+  { title: "Frontend", skills: ["React", "HTML5", "CSS3"] },
+  { title: "Backend & Databases", skills: ["Node.js", "REST APIs", "JWT Auth", "MongoDB", "SQL"] },
   {
-    title: "Frontend Development",
-    skills: ["React", "JavaScript", "TypeScript", "HTML5", "CSS3", "Bootstrap"],
+    title: "ServiceNow",
+    skills: ["Flows", "Business Rules", "AI Agent Studio", "Predictive Intelligence"],
   },
   {
-    title: "Backend Development",
-    skills: ["Node.js", "Express.js", "Python", "Java", "REST APIs", "JWT Auth", "MySQL", "MongoDB"],
+    title: "Machine Learning",
+    skills: ["scikit-learn", "pandas", "NumPy", "Decision Trees", "Logistic Regression"],
   },
-  {
-    title: "AI & Machine Learning",
-    skills: ["Machine Learning", "pandas", "NumPy", "Prompt Engineering", "TensorFlow"],
-  },
-  {
-    title: "Tools & Cloud",
-    skills: ["Git", "GitHub", "CI/CD", "VS Code"],
-  },
+  { title: "Tools", skills: ["Git", "GitHub", "VS Code"] },
 ];
 
 export default function Skills() {
@@ -46,7 +42,7 @@ export default function Skills() {
             Technologies I Work With
           </h2>
           <p className="text-gray-500 text-base font-medium max-w-lg" style={{ fontFamily: "Inter, sans-serif" }}>
-            Full-stack expertise across modern development, AI, and cloud infrastructure.
+            The languages, platforms and tools I use across full-stack, ServiceNow and machine learning work.
           </p>
         </div>
 

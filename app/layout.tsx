@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Dhanush Sudarshanam — AI/ML & Full-Stack Developer",
+  title: "Dhanush Sudarshanam — Full-Stack & ServiceNow Developer",
   description:
-    "Portfolio of Dhanush Sudarshanam, B.Tech AI & ML student, Python/ML and full-stack web developer.",
+    "Portfolio of Dhanush Sudarshanam, B.Tech AI & ML student, full-stack developer, and ServiceNow CSA and CAD certified developer.",
 };
 
 export default function RootLayout({

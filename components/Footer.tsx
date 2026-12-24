@@ -12,10 +12,10 @@ export default function Footer() {
         {/* Left Side: Creative/Production Statement */}
         <div className="flex flex-col gap-1 items-start text-left">
           <span className="text-gray-400 font-bold uppercase tracking-wider">
-            AI Engineering &amp; Modern Web Architecture
+            Full-Stack &amp; ServiceNow Development
           </span>
           <span className="text-gray-600">
-            Python · scikit-learn · React · Next.js · TypeScript
+            Java · Python · JavaScript · React · ServiceNow
           </span>
         </div>
 

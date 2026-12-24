@@ -1,6 +1,40 @@
 "use client";
 
-const projects = [
+interface Project {
+  cat: string;
+  title: string;
+  desc: string;
+  tech: string[];
+  link?: string;
+  linkLabel?: string;
+  featured: boolean;
+}
+
+const projects: Project[] = [
+  {
+    cat: "ServiceNow • Team Project",
+    title: "Guest Complaint Root-Cause Intelligence",
+    desc: "A hotel complaint solution with case routing, a 4-hour SLA with automatic escalation, and a manager dashboard. Recurrence detection and clustering link repeat complaints to one Problem record.",
+    tech: ["ServiceNow", "Predictive Intelligence"],
+    featured: true,
+  },
+  {
+    cat: "ServiceNow • AI Agent",
+    title: "Campus Lost and Found with AI Matching",
+    desc: "Rule-based match scoring plus an AI Agent that reviews likely lost and found pairs. Includes claim verification, an append-only custody log, and approval-based disposal of unclaimed items.",
+    tech: ["ServiceNow", "AI Agent", "TypeScript"],
+    link: "https://github.com/Dhanush0720/Lost_and_found_servicenow",
+    linkLabel: "View Code",
+    featured: true,
+  },
+  {
+    cat: "Full Stack • Education",
+    title: "College Inventory Management System",
+    desc: "A full-stack app that keeps a college's stock, mess and staff in one place, with RESTful APIs, JWT-protected routes, stock monitoring, and an English and Telugu interface.",
+    tech: ["React", "Node.js", "MongoDB", "JWT"],
+    link: "https://invertory-system-zeta.vercel.app",
+    featured: false,
+  },
   {
     cat: "E-commerce • Retail",
     title: "Devi Hardware and Plywoods",
@@ -9,23 +43,6 @@ const projects = [
     link: "https://devi-hardware-and-plywoods.vercel.app",
     featured: false,
   },
-  {
-    cat: "Inventory • Education",
-    title: "College Inventory System",
-    desc: "A management system that keeps a college's stock, mess and staff in one place, with role-based access, an English and Telugu interface, and password reset over WhatsApp.",
-    tech: ["React", "Node.js", "MongoDB", "JWT"],
-    link: "https://invertory-system-zeta.vercel.app",
-    featured: true,
-  },
-  {
-    cat: "Landing Page",
-    title: "CodeNow Assignment",
-    desc: "A landing page for a coding-practice platform, built as my first practical assignment for CodeNow.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    link: "https://codenow-assignment-ashen.vercel.app",
-    featured: false,
-  },
-
 ];
 
 export default function Projects() {
@@ -56,13 +73,12 @@ export default function Projects() {
             <span className="absolute -bottom-3 left-0 w-64 h-1 bg-[#ff2a2a] rounded-full block" />
           </h2>
           <p className="text-gray-500 text-base font-medium max-w-lg mt-6" style={{ fontFamily: "Inter, sans-serif" }}>
-            Full-stack web applications and front-end work, all live and ready
-            to try.
+            ServiceNow solutions with AI, and full-stack web applications.
           </p>
         </div>
 
         {/* 3-column project card grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
           {projects.map((proj) => (
             <div
               key={proj.title}
@@ -107,7 +123,8 @@ export default function Projects() {
                 ))}
               </div>
 
-              {/* Source Code link */}
+              {/* Live link, for projects that have one */}
+              {proj.link && (
               <a
                 href={proj.link}
                 target="_blank"
@@ -115,11 +132,12 @@ export default function Projects() {
                 className="flex items-center gap-1.5 text-sm font-bold text-gray-900 hover:text-[#ff2a2a] transition-colors duration-200 mt-2"
                 style={{ fontFamily: "'Space Grotesk', sans-serif" }}
               >
-                View Project
+                {proj.linkLabel ?? "View Project"}
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                 </svg>
               </a>
+              )}
             </div>
           ))}
         </div>

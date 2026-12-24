@@ -6,28 +6,35 @@ const expertiseList = [
     title: "Frontend Development",
     focus: "Interactive, fluid, and responsive user interfaces",
     desc: "Building clean, accessible, and fast client-side applications that render optimally across all viewport sizes. Prioritizing layout flow, semantic HTML, and fluid user interactions.",
-    tech: ["HTML5", "CSS3", "JavaScript", "React", "Next.js", "Tailwind CSS"],
+    tech: ["HTML5", "CSS3", "JavaScript", "React"],
   },
   {
     num: "02",
     title: "Backend Development",
     focus: "Structured databases and secure API design",
     desc: "Writing modular server-side routines, relational schemas, and document collections. Structuring data access layers to load resources and execute server operations safely.",
-    tech: ["Python", "SQL", "MongoDB", "C", "Java", "Node.js"],
+    tech: ["Node.js", "REST APIs", "JWT", "MongoDB", "SQL"],
   },
   {
     num: "03",
-    title: "AI & Machine Learning",
-    focus: "Algorithmic modeling and predictive data science",
-    desc: "Pre-processing feature datasets, training classifiers or regressors, and evaluating performance. Practical experience gained during virtual internships programming predictive modules.",
-    tech: ["scikit-learn", "pandas", "NumPy", "Decision Trees", "Logistic Regression"],
+    title: "ServiceNow Development",
+    focus: "Workflow automation and AI on the platform",
+    desc: "Building applications on ServiceNow with automated flows, business rules, AI agents, and predictive clustering. Certified as a System Administrator (CSA), Application Developer (CAD), and in Data Foundations (CIS-DF).",
+    tech: ["Flows", "Business Rules", "AI Agent Studio", "Predictive Intelligence"],
   },
   {
     num: "04",
+    title: "AI & Machine Learning",
+    focus: "Algorithmic modeling and predictive data science",
+    desc: "Pre-processing feature datasets, training classifiers or regressors, and evaluating performance. Practical experience gained during a virtual internship programming predictive modules.",
+    tech: ["scikit-learn", "pandas", "NumPy", "Decision Trees", "Logistic Regression"],
+  },
+  {
+    num: "05",
     title: "Tools & Workflows",
     focus: "Modern developer environment and pipeline safety",
     desc: "Managing codebase history, merging features, and deploying builds. Keeping projects organized with standard version control systems and collaborative coding practices.",
-    tech: ["Git", "GitHub", "VS Code", "Command Line", "Markdown"],
+    tech: ["Git", "GitHub", "VS Code"],
   },
 ];
 
@@ -58,14 +65,14 @@ export default function Expertise() {
             {expertiseList.map((exp, idx) => (
               <div
                 key={idx}
-                className="group flex flex-col border border-gray-100 bg-gray-50/50 hover:bg-gray-50 hover:border-gray-200 rounded-2xl p-8 transition-all duration-300 shadow-sm"
+                className="group flex flex-col border border-gray-100 bg-gray-50/50 hover:bg-gray-50 hover:border-gray-200 rounded-2xl p-6 sm:p-8 transition-all duration-300 shadow-sm"
               >
                 {/* Header Row */}
-                <div className="flex items-center justify-between mb-4 border-b border-gray-100 pb-4">
+                <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-4 mb-4 border-b border-gray-100 pb-4">
                   <span className="font-mono text-xl font-bold text-gray-300 group-hover:text-[var(--color-accent)] transition-colors duration-300">
                     {exp.num}
                   </span>
-                  <span className="font-mono text-[10px] text-gray-400 font-semibold uppercase tracking-wider bg-white border border-gray-150 px-3 py-1 rounded-full">
+                  <span className="font-mono text-[11px] leading-relaxed text-gray-500 font-semibold uppercase tracking-wider sm:text-[10px] sm:bg-white sm:border sm:border-gray-200 sm:px-3 sm:py-1 sm:rounded-full">
                     {exp.focus}
                   </span>
                 </div>
